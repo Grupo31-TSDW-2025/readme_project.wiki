@@ -32,7 +32,7 @@ Los desarrolladores escriben el código fuente basado en el diseño anterior.
 
 Se construyen los módulos, clases, funciones y se integran partes del sistema.
 
-**5. Pruebas (Testing)**
+## **5. Pruebas (Testing)**
 Se verifica que el software funcione correctamente y sin errores.
 
 **Tipos comunes:**
